@@ -1,6 +1,7 @@
 # Base image is the upstream OpenClaw gateway, pre-built and pushed to ECR
 # by the build-base-image workflow.
-ARG BASE_IMAGE=728951607453.dkr.ecr.us-west-2.amazonaws.com/openclaw:latest
+# Pinned (not :latest) for reproducible builds. Update via scheduled dependency checks.
+ARG BASE_IMAGE=728951607453.dkr.ecr.us-west-2.amazonaws.com/openclaw:2026-04-24
 FROM ${BASE_IMAGE}
 
 # ---------------------------------------------------------------------------
