@@ -23,7 +23,7 @@ jobs:
 
     steps:
       - name: Clone openclaw/openclaw
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           repository: openclaw/openclaw
           ref: ${{ github.event.inputs.openclaw_ref }}
